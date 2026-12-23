@@ -22,6 +22,12 @@ Profissional de **Customer Success e Customer Experience**, com mais de 10 anos 
 
 Projetos e estudos de análise de dados: tratamento e exploração de dados com Python, consultas e modelagem com SQL e dashboards em Power BI.
 
+## Projetos em destaque
+
+- 📊 **[Dashboard de Vendas de Eletrodomésticos — Power BI](https://github.com/willoshiro/power-bi-vendas-eletrodomesticos)** — dashboard de vendas por estado, item e ano, com 2.121 unidades analisadas.
+- 🐍 **[Análise de Vendas em Python](https://github.com/willoshiro/analise-vendas-python)** — análise com pandas respondendo 5 perguntas de negócio sobre 1.668 pedidos.
+- 🗄️ **[SQL — Banco de Dados para Data Science](https://github.com/willoshiro/sql-banco-de-dados-data-science)** — modelagem da Fábrica Aurora em SQL Server 2025 Express, com 6 tabelas e relações N:N.
+
 ## Vamos conversar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/williamoshiro/)
